@@ -1,0 +1,25 @@
+Set-Content ".gitignore" "# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/app/google-services.json
+android/.gradle/
+android/captures/
+android/local.properties
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Environment
+.env
+*.key"
